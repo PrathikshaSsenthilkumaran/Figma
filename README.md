@@ -526,25 +526,30 @@ a {
   font-size: 45px;
   letter-spacing: 0;
   line-height: normal;
-}
+```
 
 
-
-
-
-
-# OUTPUT:
-![Alt Text](Screenshot (92).png)
-
-
-
-
-
-
-
-
-
-
+ OUTPUT:
+ #![alt text](<Screenshot (92).png>)
 
 ## RESULT:
-The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
+The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
